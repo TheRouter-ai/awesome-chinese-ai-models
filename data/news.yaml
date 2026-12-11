@@ -1,4 +1,530 @@
 news:
+- id: github-repository-update-qwenlm-qwen-svg-ae24aa58bf
+  date: '2026-12-11'
+  title: 'GitHub repository update: QwenLM/Qwen-SVG'
+  summary: Repository tracked from an official GitHub organization.
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-svg
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/Qwen-SVG
+    published_at: '2026-12-11T06:28:27Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: github-repository-update-qwenlm-qwen4-17d77cc57d
+  date: '2026-12-10'
+  title: 'GitHub repository update: QwenLM/Qwen4'
+  summary: Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen4
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/Qwen4
+    published_at: '2026-12-10T12:43:40Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: github-repository-update-tencent-hunyuan-movieroll-5a11dc9ed7
+  date: '2026-12-08'
+  title: 'GitHub repository update: Tencent-Hunyuan/MovieRoll'
+  summary: 'MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - movieroll
+  source:
+    type: github_release
+    name: tencent-hunyuan
+    url: https://github.com/Tencent-Hunyuan/MovieRoll
+    published_at: '2026-12-08T12:56:14Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: github-repository-update-deepseek-ai-deepinfer-78e10ff062
+  date: '2026-12-10'
+  title: 'GitHub repository update: deepseek-ai/DeepInfer'
+  summary: 'DeepInfer: High-performance, large-scale inference framework for DeepSeek models'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepinfer
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/DeepInfer
+    published_at: '2026-12-10T03:53:47Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-b7fbe1c0c2
+  date: '2026-12-05'
+  title: deepseek-ai/deepseek-harness release v0.2.3-alpha.4
+  summary: '[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)  <h3 id="cn-v0.2.3-alpha.4">新增功能</h3>  - 新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。
+    @turtle2099, @CreatixChu, @LegGasai, @imccyu, @tianyicui, @turtle1999  ### 体验优化  - 工作区菜单新增“归档所有会话”，可一次归档'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4
+    published_at: '2026-12-05T14:16:33Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-3a9f79f9a7
+  date: '2026-12-11'
+  title: deepseek-ai/deepseek-harness release v0.3.0-alpha.1
+  summary: '[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)  <h3 id="cn-v0.3.0-alpha.1">新增功能</h3>  - 支持导入已登录的 DeepSeek
+    账号的 DeepSeek 会话，并提供 "聊天模式" 对话体验，详见 [导入 DeepSeek 对话指南](https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-cha'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1
+    published_at: '2026-12-11T13:42:33Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwen-qwen4-35b-a3b-1b0ed0bc0c
+  date: '2026-12-08'
+  title: 'Hugging Face model update: Qwen/Qwen4-35B-A3B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0,
+    eval-results, endpoints_compatible, region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen4-35b-a3b
+  source:
+    type: model_card
+    name: qwen
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    published_at: '2026-12-08T06:25:25.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: qwen-qwen4-35b-a3b-fp8-3cfd8538a8
+  date: '2026-12-08'
+  title: 'Hugging Face model update: Qwen/Qwen4-35B-A3B-FP8'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B,
+    base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen4-35b-a3b-fp8
+  source:
+    type: model_card
+    name: qwen
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+    published_at: '2026-12-08T06:26:25.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-embedding-omni-3b-fp8-61f3dec94c
+  date: '2026-12-11'
+  title: 'Hugging Face model update: tencent/WeMM-Embedding-Omni-3B-FP8'
+  summary: 'Model card/update on Hugging Face. Tags: sentence-transformers, safetensors, qwen3_5, fp8, quantized, transformers,
+    multimodal, embedding'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-embedding-omni-3b-fp8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8
+    published_at: '2026-12-11T15:45:26.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-embedding-omni-5b-ec9c71f07b
+  date: '2026-12-11'
+  title: 'Hugging Face model update: tencent/WeMM-Embedding-Omni-5B'
+  summary: 'Model card/update on Hugging Face. Tags: sentence-transformers, safetensors, qwen3_5, feature-extraction, transformers,
+    multimodal, embedding, mrl'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-embedding-omni-5b
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-5B
+    published_at: '2026-12-11T15:45:26.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-embedding-omni-5b-fp8-f5e9fe8023
+  date: '2026-12-11'
+  title: 'Hugging Face model update: tencent/WeMM-Embedding-Omni-5B-FP8'
+  summary: 'Model card/update on Hugging Face. Tags: sentence-transformers, safetensors, qwen3_5, fp8, quantized, transformers,
+    multimodal, embedding'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-embedding-omni-5b-fp8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8
+    published_at: '2026-12-11T15:45:27.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-embedding-omni-9b-7bebfaaa82
+  date: '2026-12-11'
+  title: 'Hugging Face model update: tencent/WeMM-Embedding-Omni-9B'
+  summary: 'Model card/update on Hugging Face. Tags: sentence-transformers, safetensors, qwen3_5, feature-extraction, transformers,
+    multimodal, embedding, mrl'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-embedding-omni-9b
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B
+    published_at: '2026-12-11T15:45:28.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-embedding-omni-9b-fp8-fe0a4605a5
+  date: '2026-12-11'
+  title: 'Hugging Face model update: tencent/WeMM-Embedding-Omni-9B-FP8'
+  summary: 'Model card/update on Hugging Face. Tags: sentence-transformers, safetensors, qwen3_5, fp8, quantized, transformers,
+    multimodal, embedding'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-embedding-omni-9b-fp8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8
+    published_at: '2026-12-11T15:45:29.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: openbmb-staffdeck-0e963b38b3
+  date: '2026-12-09'
+  title: OpenBMB/StaffDeck release 1.0.0
+  summary: ''
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - staffdeck
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/StaffDeck/releases/tag/v1.0.0
+    published_at: '2026-12-09T03:18:55Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: baai-hai-c6726349f7
+  date: '2026-12-09'
+  title: 'Hugging Face model update: BAAI/HAI'
+  summary: 'Model card/update on Hugging Face. Tags: region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - hai
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/HAI
+    published_at: '2026-12-09T14:16:57.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-vtla-model-347c5618e9
+  date: '2026-12-08'
+  title: 'Hugging Face model update: BAAI/VTLA_model'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, robotics, vision-language-action, imitation-learning,
+    bimanual manipulation, insertion, zh'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - vtla-model
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/VTLA_model
+    published_at: '2026-12-08T09:45:06.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: baai-verdiwm-d14480ac18
+  date: '2026-12-10'
+  title: 'Hugging Face model update: BAAI/VerdiWM'
+  summary: 'Model card/update on Hugging Face. Tags: region:us'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - verdiwm
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/BAAI/VerdiWM
+    published_at: '2026-12-10T07:55:40.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: internlm-sage-evolve-35b-eb587b6979
+  date: '2026-12-08'
+  title: 'Hugging Face model update: internlm/Sage-Evolve-35B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5_moe, image-text-to-text, internlm,
+    sage-evolve, self-improvement, post-training'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - sage-evolve-35b
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/internlm/Sage-Evolve-35B
+    published_at: '2026-12-08T14:03:51.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm5-15b-a2-5b-q3-gud-lco-gguf-a98a1828f3
+  date: '2026-12-05'
+  title: 'Hugging Face model update: openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, gguf, minicpm, minicpm5, moe, text-generation, long-context,
+    tool-calling'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm5-15b-a2-5b-q3-gud-lco-gguf
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF
+    published_at: '2026-12-05T12:28:45.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm5-15b-a2-5b-q4-k-m-lco-gguf-f4cd0bfb20
+  date: '2026-12-05'
+  title: 'Hugging Face model update: openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, gguf, minicpm, minicpm5, moe, text-generation, long-context,
+    tool-calling'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm5-15b-a2-5b-q4-k-m-lco-gguf
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF
+    published_at: '2026-12-05T12:27:46.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
 - id: qwenlm-qwen-code-feca8e8023
   date: '2026-09-26'
   title: QwenLM/qwen-code release Release v0.24.6
