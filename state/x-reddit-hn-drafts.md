@@ -1,40 +1,37 @@
-# Social Drafts — This Week in China AI Models (2026-W36)
+# Social Drafts — This Week in China AI Models (2026-W40)
 
-Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W36.md
+Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W40.md
 
 ## X
 
-This Week in China AI Models (2026-W36): Tencent led with Hy4-preview + FP8, ContextPilot agent/context models (8B/14B/E4B), and WeMM multimodal embeddings.
+This Week in China AI Models (2026-W40): coding-agent infrastructure took the lead.
 
-Qwen added Qwen3.8-Flash-Next + FP8, while Qwen Code and DeepSeek Harness kept pushing coding-agent tooling.
+Qwen Code v0.24.4 added SSH workspaces, secure QR pairing, plan-drift reporting, runtime controls, and tighter sandboxing. DeepSeek Harness expanded session archives, background jobs, previews, agent teams, and recovery. OpenBMB PilotDeck shipped a reliability update.
 
-Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W36.md
+Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W40.md
 
 ## Reddit
 
-Title: This Week in China AI Models: Tencent Hy4, ContextPilot, Qwen3.8-Flash-Next, WeMM embeddings
+Title: This Week in China AI Models: Qwen Code, DeepSeek Harness, and PilotDeck updates
 
 Body:
 
-This week's roundup covers 20 tracked updates from August 25–31, 2026.
+This week's roundup covers 7 tracked updates from September 22–28, 2026, led by coding-agent infrastructure rather than new foundation-model launches.
 
 Highlights:
 
-- Tencent published Hy4-preview and Hy4-preview-FP8, with an official Tencent-Hunyuan GitHub repo.
-- Tencent added ContextPilot-8B, ContextPilot-14B, and ContextPilot-E4B, tagged for context management, tool use, and agent workflows.
-- Qwen surfaced Qwen3.8-Flash-Next and an FP8 variant, plus the official foundation-model repository.
-- Tencent added WeMM-Embedding models at 2B, 4B, and 9B for multimodal text/image embedding.
-- OpenBMB updated robotics/navigation projects: MiniCPM-Robot and SimpleNav.
-- Qwen Code and DeepSeek Harness continued fast release cadences around long sessions, web shells, plugins, recovery, and multi-session coding-agent workflows.
+- Qwen Code v0.24.4 added SSH workspaces without a remote daemon, expiring QR pairing, batched workspace catalogs, plan provenance and drift reporting, runtime attestation, and tighter sandboxing.
+- DeepSeek Harness v0.1.7-alpha.1/alpha.2 expanded session archives, background workflows, live job output, agent-team coordination, spreadsheet previews, plugin management, and long-session recovery.
+- OpenBMB PilotDeck v2026.09.23 hardened plugin discovery, workspace uploads, concurrent configuration writes, responsive panels, and desktop background lifecycle behavior.
 
-Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W36.md
+Digest: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W40.md
 
 ## Hacker News
 
-Title: This Week in China AI Models: Hy4-preview, ContextPilot, Qwen3.8-Flash-Next
+Title: This Week in China AI Models: Qwen Code and DeepSeek Harness infrastructure updates
 
-URL: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W36.md
+URL: https://github.com/TheRouter-ai/awesome-chinese-ai-models/blob/main/newsletters/weekly/2026-W40.md
 
 Optional text:
 
-Weekly roundup of Chinese AI model releases. Week 36 covers Tencent Hy4-preview/FP8, Tencent ContextPilot agent/context models, Qwen3.8-Flash-Next/FP8, Tencent WeMM multimodal embeddings, OpenBMB robotics/navigation projects, and continued Qwen Code + DeepSeek Harness coding-agent tooling releases.
+Weekly roundup of Chinese AI model and tooling releases. Week 40 covers Qwen Code v0.24.4's remote-workspace and managed-runtime additions, DeepSeek Harness v0.1.7 alpha's session/background-work improvements, and an OpenBMB PilotDeck reliability release.
