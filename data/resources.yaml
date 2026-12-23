@@ -34,3 +34,13 @@ resources:
     language: zh
     verified: true
     tags: [api, docs, kimi]
+
+
+  - id: awesome-kimi-k3-2-flash
+    title: Awesome Kimi K3.2 Flash
+    type: community_list
+    provider_id: moonshot
+    url: https://github.com/dore202eth/awesome-kimi-k3.2-flash
+    language: en
+    verified: false
+    tags: [kimi, awesome-list, showcase, community]    
