@@ -25,7 +25,6 @@ resources:
     language: zh
     verified: true
     tags: [api, docs, glm]
-
   - id: moonshot-platform-docs
     title: Moonshot Platform Documentation
     type: official_docs
@@ -34,7 +33,6 @@ resources:
     language: zh
     verified: true
     tags: [api, docs, kimi]
-
 
   - id: awesome-kimi-k3-2-flash
     title: Awesome Kimi K3.2 Flash
