@@ -25,6 +25,7 @@ resources:
     language: zh
     verified: true
     tags: [api, docs, glm]
+
   - id: moonshot-platform-docs
     title: Moonshot Platform Documentation
     type: official_docs
