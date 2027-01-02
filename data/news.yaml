@@ -1,4 +1,506 @@
 news:
+- id: github-repository-update-deepseek-ai-3fs-ab016a208c
+  date: '2026-12-31'
+  title: 'GitHub repository update: deepseek-ai/3FS'
+  summary: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - 3fs
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/3FS
+    published_at: '2026-12-31T08:36:53Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-ef067cb0dc
+  date: '2027-01-02'
+  title: QwenLM/qwen-code release Release v0.36.1
+  summary: '<!-- qwen-release-notes:v2 -->  ## Highlights  - Artifacts now queries the selected Managed workspace and clearly
+    discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ([#23616](https://github.com/QwenLM/'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1
+    published_at: '2027-01-02T04:35:10Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-88d674c980
+  date: '2027-01-02'
+  title: QwenLM/qwen-code release Release v0.36.1-preview.0
+  summary: '<!-- Release notes generated using configuration in .github/release.yml at release/v0.36.1-preview.0 -->  ## What''s
+    Changed * fix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in https://github.com/QwenLM/q'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1-preview.0
+    published_at: '2027-01-02T07:36:22Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: qwenlm-qwen-code-8b5fb0aea8
+  date: '2027-01-02'
+  title: QwenLM/qwen-code release SDK TypeScript Release v0.1.68
+  summary: '## Bundled CLI Version  This SDK release bundles CLI version: 0.36.1  Source: CLI built from source (same branch/ref
+    as SDK)  ---  ## Bundled CLI Version  This SDK release bundles CLI version: 0.36.0  Source: CLI built from source (same
+    bra'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - qwen
+    models:
+    - qwen-code
+  source:
+    type: github_release
+    name: qwen
+    url: https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68
+    published_at: '2027-01-02T05:07:20Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - qwen
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-7f6c7f4f04
+  date: '2026-12-29'
+  title: deepseek-ai/deepseek-harness release v0.4.0-rc.2
+  summary: '[中文](#cn-v0.4.0-rc.2) | [English](#en-v0.4.0-rc.2)  <h3 id="cn-v0.4.0-rc.2">问题修复</h3>  - write、apply_patch 等工具新建文件操作改为使用
+    0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui - 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205  <h3 id="en-v0.4.0-rc.2">Bug Fixes'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2
+    published_at: '2026-12-29T11:27:05Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-f0b72ccf93
+  date: '2026-12-29'
+  title: deepseek-ai/deepseek-harness release v0.4.1-alpha.1
+  summary: '[中文](#cn-v0.4.1-alpha.1) | [English](#en-v0.4.1-alpha.1)    <h3 id="cn-v0.4.1-alpha.1">新增功能</h3>    - 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。
+    @Tuyixiang  - 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui    ### 体验优化    - 对话 Markdown 排版提升短回复可读性，收紧标题、链接'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1
+    published_at: '2026-12-29T13:06:03Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: deepseek-ai-deepseek-harness-f46d08812e
+  date: '2027-01-01'
+  title: deepseek-ai/deepseek-harness release v0.4.1-alpha.2
+  summary: '[中文](#cn-v0.4.1-alpha.2) | [English](#en-v0.4.1-alpha.2)  <h3 id="cn-v0.4.1-alpha.2">新增功能</h3>  - 网页搜索支持以文搜图和以图搜图，并在搜索结果中展示略缩图。
+    @LegGasai - 新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231 - 新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj  ### 体验优化  - 输入框针对长草稿场景支'
+  category: open_source
+  importance: medium
+  entities:
+    providers:
+    - deepseek
+    models:
+    - deepseek-harness
+  source:
+    type: github_release
+    name: deepseek
+    url: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2
+    published_at: '2027-01-01T09:59:37Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - deepseek
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 82
+  decision: stable_entry
+- id: tencent-deepseek-v4-1-flash-1214-dspine2-b8-989701eefb
+  date: '2026-12-29'
+  title: 'Hugging Face model update: tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, deepseek_v41, dspine, dspine2, speculative-decoding, draft-model,
+    sglang, deepseek-v4'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - deepseek-v4-1-flash-1214-dspine2-b8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+    published_at: '2026-12-29T06:37:07.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-joi-c1-avatar-c6bdea554f
+  date: '2026-12-31'
+  title: 'Hugging Face model update: tencent/Joi-C1-Avatar'
+  summary: 'Model card/update on Hugging Face. Tags: image-to-video, audio-conditioned, talking-head, lip-sync, en, zh, arxiv:2612.35768,
+    base_model:MiniMaxAI/MiniMax-H3'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - joi-c1-avatar
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/Joi-C1-Avatar
+    published_at: '2026-12-31T14:12:52.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-qwen4-35b-a3b-dspine2-b8-e97ae0e4c9
+  date: '2026-12-29'
+  title: 'Hugging Face model update: tencent/Qwen4-35B-A3B-DSpine2-b8'
+  summary: 'Model card/update on Hugging Face. Tags: safetensors, qwen3, dspine, dspine2, speculative-decoding, draft-model,
+    sglang, qwen4'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - qwen4-35b-a3b-dspine2-b8
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+    published_at: '2026-12-29T06:36:18.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: tencent-wemm-decision-27b-a92424d688
+  date: '2027-01-02'
+  title: 'Hugging Face model update: tencent/WeMM-Decision-27B'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, safetensors, qwen3_5, feature-extraction, image-text-to-text,
+    conversational, custom_code, license:apache-2.0'
+  category: model_update
+  importance: medium
+  entities:
+    providers:
+    - tencent-hunyuan
+    models:
+    - wemm-decision-27b
+  source:
+    type: model_card
+    name: tencent-hunyuan
+    url: https://huggingface.co/tencent/WeMM-Decision-27B
+    published_at: '2027-01-02T04:48:45.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - tencent-hunyuan
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 80
+  decision: stable_entry
+- id: github-repository-update-openbmb-cpm-o-desktop-69f96fda27
+  date: '2026-12-30'
+  title: 'GitHub repository update: OpenBMB/CPM-o-Desktop'
+  summary: 'CPM-o Desktop: an open-source full-duplex omni agent harness for MiniCPM-o 5.5 and other omni models.'
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - cpm-o-desktop
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/CPM-o-Desktop
+    published_at: '2026-12-30T06:25:04Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: github-repository-update-openbmb-minicpm-o-7e095f8f3e
+  date: '2026-12-31'
+  title: 'GitHub repository update: OpenBMB/MiniCPM-o'
+  summary: See, listen, and speak while thinking and acting.
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/MiniCPM-o
+    published_at: '2026-12-31T01:27:37Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: openbmb-cpm-o-desktop-4c02c27c9d
+  date: '2026-12-30'
+  title: OpenBMB/CPM-o-Desktop release CPM-o Desktop 0.2.75
+  summary: CPM-o Desktop 0.2.75  This release was built by the repository workflow from commit 3998cb093965b0f6749261173c52d70a9f04b4751ac68d5268176d82ff5ed7e1.  -
+    macOS packages are signed with the official Developer ID, notarized by Apple, and have
+  category: open_source
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - cpm-o-desktop
+  source:
+    type: github_release
+    name: source
+    url: https://github.com/OpenBMB/CPM-o-Desktop/releases/tag/v0.2.75
+    published_at: '2026-12-30T04:46:24Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - open_source
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 78
+  decision: stable_entry
+- id: openbmb-minicpm-o-5-5-32cb96cf09
+  date: '2026-12-31'
+  title: 'Hugging Face model update: openbmb/MiniCPM-o-5_5'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, onnx, safetensors, minicpmo, feature-extraction, minicpm-o,
+    minicpm-v, multimodal'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o-5-5
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM-o-5_5
+    published_at: '2026-12-31T11:03:29.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm-o-5-5-awq-1f34844326
+  date: '2026-12-31'
+  title: 'Hugging Face model update: openbmb/MiniCPM-o-5_5-AWQ'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, onnx, safetensors, minicpmo, feature-extraction, minicpm-o,
+    minicpm-v, multimodal'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o-5-5-awq
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM-o-5_5-AWQ
+    published_at: '2026-12-31T16:39:25.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm-o-5-5-gptq-c207100650
+  date: '2026-12-31'
+  title: 'Hugging Face model update: openbmb/MiniCPM-o-5_5-GPTQ'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, onnx, safetensors, minicpmo, feature-extraction, minicpm-o,
+    minicpm-v, multimodal'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o-5-5-gptq
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM-o-5_5-GPTQ
+    published_at: '2026-12-31T16:39:25.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm-o-5-5-gguf-a22cd174ac
+  date: '2026-12-31'
+  title: 'Hugging Face model update: openbmb/MiniCPM-o-5_5-gguf'
+  summary: 'Model card/update on Hugging Face. Tags: llama.cpp, gguf, quantized, moe, minicpm-o, minicpm-v, multimodal, full-duplex'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o-5-5-gguf
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf
+    published_at: '2026-12-31T16:39:25.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
+- id: openbmb-minicpm-o-5-5-int4-be7ee50543
+  date: '2027-01-01'
+  title: 'Hugging Face model update: openbmb/MiniCPM-o-5_5-int4'
+  summary: 'Model card/update on Hugging Face. Tags: transformers, onnx, safetensors, minicpmo, feature-extraction, minicpm-o,
+    minicpm-v, multimodal'
+  category: model_update
+  importance: medium
+  entities:
+    providers: []
+    models:
+    - minicpm-o-5-5-int4
+  source:
+    type: model_card
+    name: source
+    url: https://huggingface.co/openbmb/MiniCPM-o-5_5-int4
+    published_at: '2027-01-01T04:09:36.000Z'
+  verification:
+    status: verified
+    checked_by: awesome-chinese-ai-models-maintainer
+  tags:
+  - model_update
+  - chinese-ai
+  include_in_newsletter: true
+  include_in_readme: true
+  score: 76
+  decision: stable_entry
 - id: qwenlm-qwen-code-feca8e8023
   date: '2026-09-26'
   title: QwenLM/qwen-code release Release v0.24.6
